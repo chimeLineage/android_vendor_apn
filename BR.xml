@@ -130,7 +130,7 @@
         password="vivo"
         protocol="IPV4V6"
         roaming_protocol="IPV4V6"
-        type="default"
+        type="default,supl"
         user="vivo"
     />
     <apn
@@ -198,7 +198,7 @@
         password="vivo"
         protocol="IPV4V6"
         roaming_protocol="IPV4V6"
-        type="default"
+        type="default,supl"
         user="vivo"
     />
     <apn
@@ -245,7 +245,7 @@
         password="vivo"
         protocol="IPV4V6"
         roaming_protocol="IPV4V6"
-        type="default"
+        type="default,supl"
         user="vivo"
     />
     <apn
@@ -347,7 +347,7 @@
         password="vivo"
         protocol="IPV4V6"
         roaming_protocol="IPV4V6"
-        type="default"
+        type="default,supl"
         user="vivo"
     />
     <apn
